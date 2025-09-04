@@ -25,6 +25,24 @@ int main(){
     multiplier=colorToMultiplier(band3);
     tolerance=colorToTolerance(band4);
 
+    if (digit1 == -1  ||  digit2 == -1  || multiplier == -1)
+    {
+        printf("Invalid Color Input!\n");
+    }
+    else if (resistance >= 1000  &&  resistance<1000000)
+    {
+        printf("Resistance: %.2f kΩ %s\n",resistance / 1000,tolerance);
+    }
+    else if (resistance>=1000000)
+    {
+        printf("Resistance: %.2f MΩ %s\n",resistance/1000000,tolerance);
+    }
+    
+    else{
+        printf("Resistance: %.2f Ω %s\n",resistance,tolerance);
+    }
+    
+
 
 
 
