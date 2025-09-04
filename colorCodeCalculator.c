@@ -82,6 +82,7 @@ double colorToMultiplier(const char *color){
     {
         return 10000000;
     }
+    
     else if (strcmp(color,"gold") == 0)
     {
         return 0.1;
@@ -92,6 +93,42 @@ double colorToMultiplier(const char *color){
     }
     return -1;
     
+}
+// Function to get tolerance
+const char* colorToTolerance(const char *color){   
+    if (strcmp(color,"brown") == 0)
+    {
+        return "±1%";
+    }
+    else if (strcmp(color,"red") == 0)
+    {
+        return "±2%";
+    }
+    else if (strcmp(color,"green") == 0)
+    {
+        return "±0.5%";
+    }
+    else if (strcmp(color,"blue") == 0)
+    {
+        return "±0.25%";
+    }
+    else if (strcmp(color,"violet") == 0)
+    {
+        return "±0.1%";
+    }
+    else if (strcmp(color,"grey") == 0)
+    {
+        return "±0.05%";
+    }
+    else if (strcmp(color,"gold") == 0)
+    {
+        return "±5%";
+    }
+    else if (strcmp(color,"silver") == 0)
+    {
+        return "±10%";
+    }
+    return "±20%";
 }   
 
 int main(){
