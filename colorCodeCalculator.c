@@ -44,8 +44,55 @@ int colorToValue(const char *color){
     {
         return 9;
     }
+    return -1;
     
 }
+
+// Function to get multiplier
+double colorToMultiplier(const char *color){
+    if (strcmp(color,"black") == 0)
+    {
+        return 1;
+    }
+    else if (strcmp(color,"brown") == 0)
+    {
+        return 10;
+    }
+    else if (strcmp(color,"red") == 0)
+    {
+        return 100;
+    }
+    else if (strcmp(color,"orange") == 0)
+    {
+        return 1000;
+    }
+    else if (strcmp(color,"yellow") == 0)
+    {
+        return 10000;
+    }
+    else if (strcmp(color,"green") == 0)
+    {
+        return 100000;
+    }
+    else if (strcmp(color,"blue") == 0)
+    {
+        return 1000000;
+    }
+    else if (strcmp(color,"violet") == 0)
+    {
+        return 10000000;
+    }
+    else if (strcmp(color,"gold") == 0)
+    {
+        return 0.1;
+    }
+    else if (strcmp(color,"silver") == 0)
+    {
+        return 0.01;
+    }
+    return -1;
+    
+}   
 
 int main(){
 
